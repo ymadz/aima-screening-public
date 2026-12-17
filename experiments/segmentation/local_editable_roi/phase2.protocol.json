@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "study_id": "SEG_LOCAL_EDITABLE_ROI",
+  "locked_on_local_date": "2026-12-06",
+  "locked_utc": "2026-12-06T03:47:27.861136+00:00",
+  "core_approval": "2026-12-06 coordinator direction",
+  "dataset_sha256": "0fc4d2d231df1b5bf6441d44f6f34dad149da88db12917c9bdeeb904cfdda8b8",
+  "identity_gate": "All 11 frozen candidate pairs need authoritative dispositions. Existing cohort can proceed only with all 11 cleared as distinct using non-visual evidence. A confirmed issue requires a separate coordinator decision before any revised scope can be used.",
+  "recipe": {
+    "schema_version": 1,
+    "study_id": "SEG_LOCAL_EDITABLE_ROI",
+    "cohort": "eligible_only_phase1",
+    "targets": {
+      "eyelid": "visible exposed palpebral conjunctiva",
+      "nail": "visible full nail plate"
+    },
+    "seeds": {
+      "fit": 20261204,
+      "inner_scope_base": 20261204
+    },
+    "outer_scopes": "five stored E4 folds restricted at inference/training to each available modality",
+    "preprocessing": {
+      "canvas_by_site": {
+        "eyelid": 384,
+        "nail": 256
+      },
+      "geometry": "orientation-aligned native RGB; aspect preserving center letterbox; content coordinates recorded",
+      "interpolation": {
+        "rgb": "area",
+        "mask": "nearest-exact",
+        "native_probability": "bilinear"
+      },
+      "eyelid_render": "stored RGB of pinned native annotation TIFF",
+      "nail_render": "existing archival ICC-managed sRGB, including pixel-matched DNG profile override",
+      "padding_excluded_from": [
+        "loss",
+        "tree pixel sampling",
+        "native probability restoration"
+      ],
+      "neural_rgb_normalization": {
+        "divisor": 255,
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      }
+    },
+    "extra_trees": {
+      "n_estimators": 40,
+      "max_depth": 18,
+      "min_samples_leaf": 5,
+      "max_features": 0.8,
+      "n_jobs": 4,
+      "sample_caps_per_image": {
+        "positive": 3000,
+        "negative": 6000
+      },
+      "sample_without_replacement": true,
+      "features": "existing 14-feature RGB, HSV, Lab, smoothed RGB and position function applied to unpadded resized content",
+      "augmentation": "disabled",
+      "prediction_n_jobs": 1
+    },
+    "neural": {
+      "models": [
+        {
+          "id": "standard_unet",
+          "base_channels": 32,
+          "initialization": "seeded random"
+        },
+        {
+          "id": "mobilenetv3_small_unet",
+          "initialization": "ImageNet1K_V1 cached offline",
+          "encoder_weights_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f"
+        }
+      ],
+      "optimizer": "AdamW",
+      "lr": {
+        "scratch_and_decoder": 0.0003,
+        "pretrained_encoder": 0.0001
+      },
+      "weight_decay": 0.0001,
+      "microbatch": 2,
+      "gradient_accumulation_steps": 4,
+      "flush_remainder": "rescale by actual microbatches in the final optimizer update",
+      "encoder_batchnorm": "freeze ImageNet running statistics; affine parameters trainable",
+      "epochs": 40,
+      "checkpoint": "final fixed epoch",
+      "compute_dtype": "float32",
+      "augmentation_training_only": {
+        "horizontal_flip_probability": 0.5,
+        "rotation_degrees_uniform": [
+          -7,
+          7
+        ],
+        "scale_uniform": [
+          0.95,
+          1.05
+        ],
+        "brightness_multiplier_uniform": [
+          0.95,
+          1.05
+        ],
+        "mask_and_validity_transform": "same geometry with nearest neighbor; zero fill; revert transformations that remove all foreground"
+      },
+      "loss": {
+        "bce_with_logits_weight": 0.5,
+        "soft_foreground_dice_weight": 0.5,
+        "validity_mask_excludes_padding": true
+      }
+    },
+    "evaluation": {
+      "probability_cutoff_after_native_restoration": 0.5
+    }
+  },
+  "core_fits": 30,
+  "selection": "One fixed recipe and seed per arm and site. No tuning or architecture elimination on outer-held-out scores. No optional arms in the core.",
+  "smoke": {
+    "outer_fold": 1,
+    "training_cases": 12,
+    "probe_cases": 1,
+    "epochs": 1,
+    "scope": "Deterministically select within fold 1 outer-training IDs. Separate engineering probe stays inside the same outer-training scope. Produce no outer-fold predictions."
+  },
+  "evaluation": {
+    "primary": "Participant-native delivered-polygon Dice per site with absent, failed and abstained proposals counted as zero.",
+    "secondary": [
+      "raw Dice and IoU",
+      "precision, recall and relative area error",
+      "surface Dice and HD95",
+      "proposal coverage and runtime",
+      "paired downstream drift at frozen thresholds"
+    ],
+    "surface_tolerance_fraction": 0.005,
+    "surface_tolerance_interpretation": "Prespecified descriptive secondary setting, not a physical distance or clinical threshold.",
+    "polygon_vertex_limit": 300,
+    "contour_epsilon_native_px": [
+      0.5,
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "polygon_mask_fidelity_dice": 0.98,
+    "polygon_rule": "One boundary; use first acceptable epsilon in order; otherwise manual fallback with reason. Compare editor-rasterized polygon to raw model mask.",
+    "downstream": "Use original held-out classifier pipelines and thresholds; keep confirmed conjunctiva or plate and a second central nail review."
+  },
+  "implementation_sha256": {
+    "experiments/segmentation/local_editable_roi/smoke.py": "63b90500a74f5d4596d5f63ff41aa411347927ef6ddb679b4cb312370e0461a1",
+    "experiments/segmentation/local_editable_roi/prepare.py": "05b60b99d89cb49f64794f3cbf16633a68330512243cdf17df99f0fb2832d49b",
+    "experiments/segmentation/local_editable_roi/geometry.py": "1805c903340daed0431afc762c3730521b8bad873129cb44c2e92027a48e10ee",
+    "experiments/segmentation/local_editable_roi/models.py": "38a216942856e82dd6c2160026fe8e62e4ec0796c545c5bb6a3d30bc309b30a4",
+    "experiments/segmentation/local_editable_roi/scopes.py": "f0891307e05332439f5566727c8cb42cbc48046b098fabadc15318b7c6c0c316",
+    "experiments/segmentation/local_editable_roi/evaluate.py": "6e9f626ccf6757f5f9b5207e953ce5bf38fb5dff578682dd3207841584dfaf46",
+    "experiments/segmentation/local_editable_roi/protocol.py": "f031ace11ea8d072e8dc796a9b5e11f2debb48a5e1f809ea255230c942870d7d",
+    "experiments/segmentation/local_editable_roi/identity_review.py": "d7745a669e0e446b5afccdfdfbc8996d1ddccb0a23a40b50df439ac2469fcfea",
+    "src/segmentation_model.py": "f9309b2e478588e3731215d340a702e5177997349d4c659ba83788a75a47bb51",
+    "src/segmentation_prototype.py": "3585f1004a20e7899854c32abe9ca7b7436ad66f9aeb785e5cf3ba4bc51f92e8",
+    "src/local_color_features.py": "85a35906902824ef5b2c3d52d5ca3641b9717d450e1c8acfe9b778b6d6b0c55f",
+    "src/local_eyelid_validation.py": "5ecb253ff00a3b2bfa5406bf845814d22e5c63a60140c0574632daa6886b08b9",
+    "src/local_nail_patch_extraction.py": "4830c787b23baf4854177a14362d2e804c149d4861fd4b4071dca74ba9a80dbc",
+    "prototype/imaging.py": "a2a99aac692c63b6e290e2f238e2e316204a8432241a2896bd5825908bd6608c",
+    "src/nail_bed_annotation_pilot.py": "cca4396ce69954ccaa181b861c478692821a898ad484fb7b5980dfee6f1190aa"
+  },
+  "revision": 3,
+  "supersedes_sha256": "c3a428776aabbc47667c58767d89ec285da735cb7ef1c765abbe191145625db6",
+  "revision_reason": "Synthetic pretrained MobileNet MPS backward required contiguous NCHW inputs. This changes memory layout only. Serial tree checkpoint replay from revision 2 is retained. No held-out result was accessed."
+}

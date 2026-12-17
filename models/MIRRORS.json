@@ -1,0 +1,537 @@
+{
+  "description": "Every file in this repository that was copied from the private AIMA research repository. Each copy is byte-identical to its source at the commit below.",
+  "source_repository": "private AIMA research repository",
+  "source_commit": "93c6a00bce20c038a973503030ca1f54fa822075",
+  "files": [
+    {
+      "path": "experiments/exploratory/noise_robustness/noise.py",
+      "source_path": "experiments/exploratory/noise_robustness/noise.py",
+      "sha256": "f81e56f2760c243cb6dff42b7629a66c3ffbee637c12a2d90e7d91f24f47ab0e"
+    },
+    {
+      "path": "experiments/exploratory/representative_robustness/design.json",
+      "source_path": "experiments/exploratory/representative_robustness/design.json",
+      "sha256": "844922dc5a02bac3fc5d995de9419a6305cb0c818b5d4e021380e89a57b4341c"
+    },
+    {
+      "path": "experiments/exploratory/representative_robustness/eyelid.py",
+      "source_path": "experiments/exploratory/representative_robustness/eyelid.py",
+      "sha256": "6e07957e705966e5a67ad148b050b284e1dbc5423f0a1b08277afe3e55efb308"
+    },
+    {
+      "path": "experiments/exploratory/representative_robustness/nail.py",
+      "source_path": "experiments/exploratory/representative_robustness/nail.py",
+      "sha256": "509716745af862bf39e3a09b101527d74b52174295d4e2dd8bf2a2d66ae81382"
+    },
+    {
+      "path": "experiments/exploratory/representative_robustness/shared.py",
+      "source_path": "experiments/exploratory/representative_robustness/shared.py",
+      "sha256": "5660e4197953d7296e39f577a9af137654701452d311bec8edd0f9ae9d047338"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/inputs.py",
+      "source_path": "experiments/fusion/dual_site_optimization/inputs.py",
+      "sha256": "2e6dc7284538e7c91e4dad8f6b902a9742e851def074b56e6b9750ee7770af9f"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/modeling.py",
+      "source_path": "experiments/fusion/dual_site_optimization/modeling.py",
+      "sha256": "3deca4c9370f7097caaa47abbd89161ce8043ddfec67c5690ac6333742de080c"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/run.py",
+      "source_path": "experiments/fusion/dual_site_optimization/run.py",
+      "sha256": "803bb81cef024e53f748100b58e33fa2b0e29a24d73719e9c85452d95c8032f6"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/deployment.py",
+      "source_path": "experiments/segmentation/local_editable_roi/deployment.py",
+      "sha256": "5ef8faef0c716c486aa5568b68389dca31fdbfcda8b0dcd77fe74438f201b79e"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/development.py",
+      "source_path": "experiments/segmentation/local_editable_roi/development.py",
+      "sha256": "3f8baa3bf00730e96c7dff9b34051179c2e0028c82b55d03be9e66f12a9a51e8"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/development_amendment.v1.json",
+      "source_path": "experiments/segmentation/local_editable_roi/development_amendment.v1.json",
+      "sha256": "10855f3f5287bc229351b2ff2dffaa21ecd88a356d6c550e89267eab78fc6021"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/evaluate.py",
+      "source_path": "experiments/segmentation/local_editable_roi/evaluate.py",
+      "sha256": "6e9f626ccf6757f5f9b5207e953ce5bf38fb5dff578682dd3207841584dfaf46"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/geometry.py",
+      "source_path": "experiments/segmentation/local_editable_roi/geometry.py",
+      "sha256": "1805c903340daed0431afc762c3730521b8bad873129cb44c2e92027a48e10ee"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/identity_review.py",
+      "source_path": "experiments/segmentation/local_editable_roi/identity_review.py",
+      "sha256": "d7745a669e0e446b5afccdfdfbc8996d1ddccb0a23a40b50df439ac2469fcfea"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/models.py",
+      "source_path": "experiments/segmentation/local_editable_roi/models.py",
+      "sha256": "38a216942856e82dd6c2160026fe8e62e4ec0796c545c5bb6a3d30bc309b30a4"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/phase2.protocol.json",
+      "source_path": "experiments/segmentation/local_editable_roi/phase2.protocol.json",
+      "sha256": "ecabdcb1048c0cce92ec43061c86fbac790a20dedb79402195edf9e1fd6e1ada"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/phase2.protocol.sha256",
+      "source_path": "experiments/segmentation/local_editable_roi/phase2.protocol.sha256",
+      "sha256": "0b0eaca107258abdd4590030e040ce8f05860cf6994ffd79b512e766e1a94fcd"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/prepare.py",
+      "source_path": "experiments/segmentation/local_editable_roi/prepare.py",
+      "sha256": "05b60b99d89cb49f64794f3cbf16633a68330512243cdf17df99f0fb2832d49b"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/protocol.py",
+      "source_path": "experiments/segmentation/local_editable_roi/protocol.py",
+      "sha256": "f031ace11ea8d072e8dc796a9b5e11f2debb48a5e1f809ea255230c942870d7d"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/review_ui/app.js",
+      "source_path": "experiments/segmentation/local_editable_roi/review_ui/app.js",
+      "sha256": "37b55f0cff155ebbb3343e3bfb33c1ab216e81f6044e58ddd6cd696e2b8fd188"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/review_ui/index.html",
+      "source_path": "experiments/segmentation/local_editable_roi/review_ui/index.html",
+      "sha256": "e6ba5187b37c1c1788a72aaf1cf09beca93877107eca3109766d34ad3e2871a6"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/review_ui/style.css",
+      "source_path": "experiments/segmentation/local_editable_roi/review_ui/style.css",
+      "sha256": "3066aa29b25d675c93a1d75a24587adcc8abb79decb818f6dabb824d7826da8b"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/scopes.py",
+      "source_path": "experiments/segmentation/local_editable_roi/scopes.py",
+      "sha256": "f0891307e05332439f5566727c8cb42cbc48046b098fabadc15318b7c6c0c316"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/smoke.py",
+      "source_path": "experiments/segmentation/local_editable_roi/smoke.py",
+      "sha256": "63b90500a74f5d4596d5f63ff41aa411347927ef6ddb679b4cb312370e0461a1"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/test_phase1.py",
+      "source_path": "experiments/segmentation/local_editable_roi/test_phase1.py",
+      "sha256": "599a579ccc9b5e50757ebb8ec022cb463127143754c79582033e2f9f7337113c"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/test_review.py",
+      "source_path": "experiments/segmentation/local_editable_roi/test_review.py",
+      "sha256": "b2297cee84b57b58ae957806edd5d1ab334f5c85b3da7646a9e2a4c8a652ddce"
+    },
+    {
+      "path": "experiments/segmentation/local_editable_roi/test_smoke_backends.py",
+      "source_path": "experiments/segmentation/local_editable_roi/test_smoke_backends.py",
+      "sha256": "311fc5297ace13b8b2522ba8e01a3b5fe0a14b2c9863eabe9400c2bb8249a28e"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/__init__.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_color_data.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_color_data.py",
+      "sha256": "6459167efdbd11192e15d74da811e99ee38bca312f7084389ad050a77407284f"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_color_models.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_color_models.py",
+      "sha256": "b95b432d7a7d8c7c45f7d3a50ab7d5da4a4b2425afedcca53b945489da2496d4"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_color_run.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_color_run.py",
+      "sha256": "03fa5d9fc67fa031d76463ffc0a33dce36d4a20b5b388abba50a8866815eaa95"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_transfer_data.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_transfer_data.py",
+      "sha256": "19579f89c7a22982b05e6341037405cc09a3f8e3f35c3c49ff0856ff685bf1ef"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_transfer_evaluation.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_transfer_evaluation.py",
+      "sha256": "fa442e42854e0b9b687034affc1a5c84842f0d3a09194814c7f3f94d82abfdc8"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_transfer_neural.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_transfer_neural.py",
+      "sha256": "42ece560e66c73c74da17ae6d65fa753dd85f3f9e2e57070cbc0e05cdd0a6345"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/eyelid_transfer_run.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_transfer_run.py",
+      "sha256": "46f59d718227f2781c7fb3270cc0f11ac6ede2e21dd1bfa4647c60580ada045e"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_annotation_manifest.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_annotation_manifest.py",
+      "sha256": "152d2e371f539c219c26ab6e7ab408e9555c8fa88aa239776b424089b821d36a"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_classifier.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_classifier.py",
+      "sha256": "962ad54de7b4fff0bec55a78b4660203593fd5c137b69efde51fdf89f73a86f1"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_hybrid_evaluation.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_hybrid_evaluation.py",
+      "sha256": "44060a6d1b631f0a6d5f9c35fd35902f8795e11b4a42f780bc0a0799252ca1f6"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_hybrid_features.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_hybrid_features.py",
+      "sha256": "aa65eb3722d1b12226e293736910c38efe15419095f0b840db7e016dd6d7b477"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_hybrid_model.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_hybrid_model.py",
+      "sha256": "bd5faf925813c0bdf2e08ec9aa9a0295f790f8bab633feecf6cebaee10a6794a"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_readiness.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_readiness.py",
+      "sha256": "37c49ce086dc1741e955452633db6b1fdcac836fc419aa779b59c71b1e3cdc8d"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_eyelid_validation.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_validation.py",
+      "sha256": "5ecb253ff00a3b2bfa5406bf845814d22e5c63a60140c0574632daa6886b08b9"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/local_who2024_cohort.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_who2024_cohort.py",
+      "sha256": "dd948f89fdd17103b74ba84d1d09e23137681a75c94fb5b3b53014790eddd83a"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/preserve_local_experiment.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/preserve_local_experiment.py",
+      "sha256": "00de7c695101390c485130fb01dd9a8ccc8561c70c887e2fcaa02249972be3d0"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/public_segmentation_data.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/public_segmentation_data.py",
+      "sha256": "4e83a96343598c3b022a020ce91a5e8aefe9001daa1765bbdb1fde4b125b03dd"
+    },
+    {
+      "path": "models/conjunctiva_e4/src/register_local_annotation_reviews.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/register_local_annotation_reviews.py",
+      "sha256": "05914d99f322b9808bae091a9556f6ddd60aff2596dc1713ccbc3bdae317a5cd"
+    },
+    {
+      "path": "models/fingernail_n_aug/analyze.py",
+      "source_path": "models/fingernail_n_aug/analyze.py",
+      "sha256": "c8077c649824b5c3b5680980f14a264e6f8ecfc3ca62a52aa0c5d2c631b89c2d"
+    },
+    {
+      "path": "models/fingernail_n_aug/augmentation.py",
+      "source_path": "models/fingernail_n_aug/augmentation.py",
+      "sha256": "4c70e36f1afb9da556b2ec82228b40db323fcac95a2e2c17a5b0aa5eed2fae44"
+    },
+    {
+      "path": "models/fingernail_n_aug/config.json",
+      "source_path": "models/fingernail_n_aug/config.json",
+      "sha256": "b641ddd1d73f2ceea2cff326c4627611038f6a3dfa4f522d5a88ef51913d6d72"
+    },
+    {
+      "path": "models/fingernail_n_aug/prepare_inputs.py",
+      "source_path": "models/fingernail_n_aug/prepare_inputs.py",
+      "sha256": "32cc5d2a731f5f3d7901329caec8d86ebd73b5cc50d82149415afb03e4c59268"
+    },
+    {
+      "path": "models/fingernail_n_aug/run_study.py",
+      "source_path": "models/fingernail_n_aug/run_study.py",
+      "sha256": "6ba81de259abbc6fd3307a28239daaea436680cf28b32b373108f43e29784e7d"
+    },
+    {
+      "path": "models/fusion_geometric/analyze.py",
+      "source_path": "models/fusion_geometric/analyze.py",
+      "sha256": "f5617840020b8be66828b35b19b372ca3cf250d494e3b5e3d59a84fef1b3c5b1"
+    },
+    {
+      "path": "models/fusion_geometric/inputs.py",
+      "source_path": "models/fusion_geometric/inputs.py",
+      "sha256": "2e6dc7284538e7c91e4dad8f6b902a9742e851def074b56e6b9750ee7770af9f"
+    },
+    {
+      "path": "models/fusion_geometric/modeling.py",
+      "source_path": "models/fusion_geometric/modeling.py",
+      "sha256": "3deca4c9370f7097caaa47abbd89161ce8043ddfec67c5690ac6333742de080c"
+    },
+    {
+      "path": "models/fusion_geometric/run.py",
+      "source_path": "models/fusion_geometric/run.py",
+      "sha256": "803bb81cef024e53f748100b58e33fa2b0e29a24d73719e9c85452d95c8032f6"
+    },
+    {
+      "path": "prototype/demo.py",
+      "source_path": "prototype/demo.py",
+      "sha256": "e74b7454fefcc6d9b2fc7ee0be5df76d642a88c741110e2e4c089bf967cb7d9d"
+    },
+    {
+      "path": "prototype/evaluation.py",
+      "source_path": "prototype/evaluation.py",
+      "sha256": "11431acfb6810f6b1cfb84e6546def037cff859f71d190d99003f98118666fdd"
+    },
+    {
+      "path": "prototype/fit.py",
+      "source_path": "prototype/fit.py",
+      "sha256": "5fee06bd51d54483c595732e66ff2579de0ad44784440980227293e1ecf6d010"
+    },
+    {
+      "path": "prototype/imaging.py",
+      "source_path": "prototype/imaging.py",
+      "sha256": "a2a99aac692c63b6e290e2f238e2e316204a8432241a2896bd5825908bd6608c"
+    },
+    {
+      "path": "prototype/inference.py",
+      "source_path": "prototype/inference.py",
+      "sha256": "33f828ead1c94f278f318517e698a6deeeb4ec4bbf9c31c450b40a043eeee68d"
+    },
+    {
+      "path": "prototype/registered.py",
+      "source_path": "prototype/registered.py",
+      "sha256": "fbfa1803185e9c99381d6868319575a0686996ac1e8a2780bc5f8ba10ec4febf"
+    },
+    {
+      "path": "prototype/runtime.py",
+      "source_path": "prototype/runtime.py",
+      "sha256": "ecc0dd941aef670add70447dce5941d632c31beba5ff4328eb2d3e561bfe1cf1"
+    },
+    {
+      "path": "prototype/segmentation.py",
+      "source_path": "prototype/segmentation.py",
+      "sha256": "786465d694c0c29dfd16af92c2309b251d99e902c45438d40b4956a2f55af5a4"
+    },
+    {
+      "path": "prototype/server.py",
+      "source_path": "prototype/server.py",
+      "sha256": "52389c4809994b05b0f17aff72094524ab2dc391b426594ba92bc91ec9694e02"
+    },
+    {
+      "path": "prototype/service.py",
+      "source_path": "prototype/service.py",
+      "sha256": "8e5a8c0879ba120aaa81f75c766571cd1bb565aead8fca07e93b5349817b6b18"
+    },
+    {
+      "path": "prototype/static/app.js",
+      "source_path": "prototype/static/app.js",
+      "sha256": "959ad3d5c4e7112bd679ec13d078c8bc85460661d99187805c46348263c3a7fc"
+    },
+    {
+      "path": "prototype/static/editor.js",
+      "source_path": "prototype/static/editor.js",
+      "sha256": "62377a15fc1c8d1667f4647f43be8d6d1cea0c6101025567f53d6912e35e6547"
+    },
+    {
+      "path": "prototype/static/evaluation.js",
+      "source_path": "prototype/static/evaluation.js",
+      "sha256": "da93c7e0c5c1fa5314b6f5c3e5229179fbe88753c2be44de2bed099da13cbac6"
+    },
+    {
+      "path": "prototype/static/index.html",
+      "source_path": "prototype/static/index.html",
+      "sha256": "26e67d8449cfb28c04a39a0ee69eddf0b000122d8261455faf4bfd5d93f64a5c"
+    },
+    {
+      "path": "prototype/static/style.css",
+      "source_path": "prototype/static/style.css",
+      "sha256": "8f4b86b630d136ee0e18d82eab598b7844ab1a221242777010e567b19fc95963"
+    },
+    {
+      "path": "prototype/test_segmentation.py",
+      "source_path": "prototype/test_segmentation.py",
+      "sha256": "b614689dd1a316fbc4d6c67eccb3e543399bc65921bc18ee1d147f59269e578c"
+    },
+    {
+      "path": "requirements.txt",
+      "source_path": "requirements.txt",
+      "sha256": "c9ddf68b5ed2b14214d1fd0b3f364e5d5950c20474e09a8e73b0114fa15af85c"
+    },
+    {
+      "path": "scripts/demo_representative_pair.py",
+      "source_path": "scripts/demo_representative_pair.py",
+      "sha256": "30ee253c4056906023d27633b19ddaeb35bf17d80f9eea6c76f30d8d4639d1ee"
+    },
+    {
+      "path": "src/__init__.py",
+      "source_path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/central_nail_roi_review.py",
+      "source_path": "src/central_nail_roi_review.py",
+      "sha256": "e513af6a4615a264b779e4329068ecf15ee90a125e4d5cb4e9a17ab466c897b4"
+    },
+    {
+      "path": "src/evaluation/__init__.py",
+      "source_path": "src/evaluation/__init__.py",
+      "sha256": "8fc4a4cae58dcd41d195ecca7cf9e7837f536ab81105fa6367ef501552facccb"
+    },
+    {
+      "path": "src/evaluation/experiment_registry.py",
+      "source_path": "src/evaluation/experiment_registry.py",
+      "sha256": "80d2574b80d7ca764a672de7603dccf5e0a778881c6e384a1b50f7837f7908ed"
+    },
+    {
+      "path": "src/eyelid_e5_fusion_projection.py",
+      "source_path": "src/eyelid_e5_fusion_projection.py",
+      "sha256": "318ac04066b2c350e9ee8934658c6d96a95f069cfc2d8474f751e817911bbdd1"
+    },
+    {
+      "path": "src/eyelid_transfer_neural.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/eyelid_transfer_neural.py",
+      "sha256": "42ece560e66c73c74da17ae6d65fa753dd85f3f9e2e57070cbc0e05cdd0a6345"
+    },
+    {
+      "path": "src/local_annotation_manifest.py",
+      "source_path": "src/local_annotation_manifest.py",
+      "sha256": "73309856f9e390877f589eebe0e1ae9841860b5ecb466f28937c72ac1a1f52a2"
+    },
+    {
+      "path": "src/local_color_features.py",
+      "source_path": "src/local_color_features.py",
+      "sha256": "85a35906902824ef5b2c3d52d5ca3641b9717d450e1c8acfe9b778b6d6b0c55f"
+    },
+    {
+      "path": "src/local_eyelid_classifier.py",
+      "source_path": "src/local_eyelid_classifier.py",
+      "sha256": "962ad54de7b4fff0bec55a78b4660203593fd5c137b69efde51fdf89f73a86f1"
+    },
+    {
+      "path": "src/local_eyelid_hybrid_features.py",
+      "source_path": "experiments/eyelid/e4/source_snapshot/src/local_eyelid_hybrid_features.py",
+      "sha256": "aa65eb3722d1b12226e293736910c38efe15419095f0b840db7e016dd6d7b477"
+    },
+    {
+      "path": "src/local_eyelid_readiness.py",
+      "source_path": "src/local_eyelid_readiness.py",
+      "sha256": "37c49ce086dc1741e955452633db6b1fdcac836fc419aa779b59c71b1e3cdc8d"
+    },
+    {
+      "path": "src/local_eyelid_validation.py",
+      "source_path": "src/local_eyelid_validation.py",
+      "sha256": "5ecb253ff00a3b2bfa5406bf845814d22e5c63a60140c0574632daa6886b08b9"
+    },
+    {
+      "path": "src/local_nail_central_roi_experiment.py",
+      "source_path": "src/local_nail_central_roi_experiment.py",
+      "sha256": "12e574ba0000c657fee810df7a2b571503662654938b652e0303e93742423c7a"
+    },
+    {
+      "path": "src/local_nail_hb_e1.py",
+      "source_path": "src/local_nail_hb_e1.py",
+      "sha256": "41d18882fb1b14cbe29b4d4f6d2b82e34b6899240393a7c3be86ede684bbcdca"
+    },
+    {
+      "path": "src/local_nail_hb_embeddings.py",
+      "source_path": "src/local_nail_hb_embeddings.py",
+      "sha256": "363f362542621314ef14d915f4e61125812fc4577743f7f3221cff7825b878b9"
+    },
+    {
+      "path": "src/local_nail_hb_evaluation.py",
+      "source_path": "src/local_nail_hb_evaluation.py",
+      "sha256": "476a00ec099ec1332efd06757f9399952b815d369aca0bf7e31dc673cbf12d9a"
+    },
+    {
+      "path": "src/local_nail_patch_direct_classifier.py",
+      "source_path": "src/local_nail_patch_direct_classifier.py",
+      "sha256": "0bc873643eb46a6375a4c44a07a7513247f3d6d51a7aec8a9e98aff61ecc9d08"
+    },
+    {
+      "path": "src/local_nail_patch_extraction.py",
+      "source_path": "src/local_nail_patch_extraction.py",
+      "sha256": "4830c787b23baf4854177a14362d2e804c149d4861fd4b4071dca74ba9a80dbc"
+    },
+    {
+      "path": "src/local_who2024_cohort.py",
+      "source_path": "src/local_who2024_cohort.py",
+      "sha256": "dd948f89fdd17103b74ba84d1d09e23137681a75c94fb5b3b53014790eddd83a"
+    },
+    {
+      "path": "src/multimodal_fusion_experiment.py",
+      "source_path": "src/multimodal_fusion_experiment.py",
+      "sha256": "aeeb04eef645b53243bba434c2e5196aec2d09f03799c967c03b1d9563332ac3"
+    },
+    {
+      "path": "src/multimodal_fusion_sensitivity.py",
+      "source_path": "src/multimodal_fusion_sensitivity.py",
+      "sha256": "777f5ce54be9394f9ddfd1477871d4225615f93d3e35d537f01016c5e54c6743"
+    },
+    {
+      "path": "src/nail_bed_annotation_pilot.py",
+      "source_path": "src/nail_bed_annotation_pilot.py",
+      "sha256": "cca4396ce69954ccaa181b861c478692821a898ad484fb7b5980dfee6f1190aa"
+    },
+    {
+      "path": "src/nail_glare_candidates.py",
+      "source_path": "src/nail_glare_candidates.py",
+      "sha256": "e259e706fe90475e515651e3e77599bf7d3c65b9b2bba4734a4be665a309e4e4"
+    },
+    {
+      "path": "src/preserve_local_experiment.py",
+      "source_path": "src/preserve_local_experiment.py",
+      "sha256": "00de7c695101390c485130fb01dd9a8ccc8561c70c887e2fcaa02249972be3d0"
+    },
+    {
+      "path": "src/register_local_annotation_reviews.py",
+      "source_path": "src/register_local_annotation_reviews.py",
+      "sha256": "05914d99f322b9808bae091a9556f6ddd60aff2596dc1713ccbc3bdae317a5cd"
+    },
+    {
+      "path": "src/render_local_annotation_tiffs.py",
+      "source_path": "src/render_local_annotation_tiffs.py",
+      "sha256": "3106dc9bafbc45cee3c03fdf9c1317e0ea1d499110e9df469e5cf3e866580d99"
+    },
+    {
+      "path": "src/segmentation_model.py",
+      "source_path": "src/segmentation_model.py",
+      "sha256": "f9309b2e478588e3731215d340a702e5177997349d4c659ba83788a75a47bb51"
+    },
+    {
+      "path": "src/segmentation_prototype.py",
+      "source_path": "src/segmentation_prototype.py",
+      "sha256": "3585f1004a20e7899854c32abe9ca7b7436ad66f9aeb785e5cf3ba4bc51f92e8"
+    },
+    {
+      "path": "src/verify_local_nail_central_roi.py",
+      "source_path": "src/verify_local_nail_central_roi.py",
+      "sha256": "f337c5a426abd989dd711087fff7886d04bcc7c587ddd044874e56470a23d016"
+    },
+    {
+      "path": "src/verify_local_nail_hb_e1.py",
+      "source_path": "src/verify_local_nail_hb_e1.py",
+      "sha256": "bd5909c367a8b07964b5095ee3f1a397f51afdaf44ef19f6502fe97dab58510e"
+    },
+    {
+      "path": "src/verify_local_nail_patch_extraction.py",
+      "source_path": "src/verify_local_nail_patch_extraction.py",
+      "sha256": "0451a148e02e109d4713d69703e044f7161db2add042b1abf59ac18b3bc43427"
+    },
+    {
+      "path": "src/yakimov_nail_transfer.py",
+      "source_path": "src/yakimov_nail_transfer.py",
+      "sha256": "529c9f95101defac0751935e75a8891ba88206ff478faee6a7ed21f8cbba122d"
+    },
+    {
+      "path": "src/yakimov_public_replication.py",
+      "source_path": "src/yakimov_public_replication.py",
+      "sha256": "da8a42952e11f5853510ff9a9acbe5eed34e0d05ce7f82197bc6a5236358fbf0"
+    }
+  ]
+}

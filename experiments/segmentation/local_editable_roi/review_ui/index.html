@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AIMA · Nail identity review</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap top"><strong>AIMA</strong><span id="reviewer">Private local review</span></div></header>
+  <main class="wrap">
+    <h1>Nail identity review</h1>
+    <p id="status" role="status" aria-live="polite">Connecting to the local review…</p>
+    <section id="workspace" hidden>
+      <nav aria-label="Review queue">
+        <label for="queue">Pair</label>
+        <select id="queue"></select>
+        <button type="button" id="previous">Previous</button>
+        <button type="button" id="next">Next</button>
+        <span id="progress"></span>
+      </nav>
+      <p id="similarity"></p>
+      <div id="comparison"></div>
+      <div class="bottom">
+        <form id="decision">
+          <h2>Record disposition</h2>
+          <p>Use the acquisition or coding record to verify identity. Appearance is a review cue.</p>
+          <label for="outcome">Disposition</label>
+          <select id="outcome" required>
+            <option value="">Select a disposition</option>
+            <option value="different">Confirmed different participants</option>
+            <option value="same">Confirmed same participant</option>
+            <option value="linkage">Duplicate acquisition or incorrect linkage</option>
+            <option value="uncertain">Uncertain or requires further investigation</option>
+          </select>
+          <label for="evidence">Evidence reviewed</label>
+          <select id="evidence" required>
+            <option value="">Select an evidence source</option>
+            <option value="acquisition_log">Acquisition log or original lineage</option>
+            <option value="coding_register">Participant coding register</option>
+            <option value="custodian_confirmation">Authorized custodian confirmation</option>
+            <option value="other_documentary">Other documentary evidence</option>
+            <option value="pending">Evidence pending (uncertain only)</option>
+          </select>
+          <label for="notes">Notes and evidence reference</label>
+          <textarea id="notes" rows="4" minlength="3" maxlength="4000" required></textarea>
+          <label class="attest"><input id="authorized" type="checkbox" required> I am authorized to review this pair.</label>
+          <button type="submit" class="save">Save disposition</button>
+          <p id="save-status" role="status"></p>
+        </form>
+        <aside>
+          <h2>Identity history</h2>
+          <p id="prior"></p>
+          <ol id="history"></ol>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

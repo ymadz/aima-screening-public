@@ -1,0 +1,19 @@
+{
+  "id": "REPRESENTATIVE_ROBUSTNESS",
+  "frozen_at": "2026-11-25T15:42:09+08:00",
+  "design_role": "retrospective extension frozen before new degraded-image outcomes",
+  "question": "How does controlled image degradation affect the screening performance of the representative single-site and dual-site anemia screening models?",
+  "levels": {"gaussian": {"low": 0.005, "medium": 0.01, "high": 0.02}, "blur": {"low": 0.3, "medium": 0.5, "high": 0.7}, "jpeg": {"low": 95, "medium": 90, "high": 85}},
+  "perturbation_seeds": [20261206, 20261207, 20261208],
+  "noise_streams": {"eyelid": "native_color", "nail": "cnn"},
+  "fusion_seeds": [20261029, 20261030, 20261031],
+  "scenarios": {"clean": ["clean", "clean"], "eyelid_only": ["degraded", "clean"], "nail_only": ["clean", "degraded"], "both": ["degraded", "degraded"]},
+  "clean_score_tolerance": {"eyelid": 1e-12, "nail": 1e-6, "fusion": 1e-6},
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261116,
+  "cohorts": {"eyelid": [119, 19, 100], "nail": [113, 18, 95], "matched": [113, 18, 95]},
+  "clean_confusion_tp_fn_fp_tn": {"eyelid": [14, 5, 22, 78], "nail": [11, 7, 12, 83], "fusion_20261029": [15, 3, 18, 77]},
+  "primary_endpoint": "sensitivity",
+  "accompanying_endpoints": ["specificity", "positive_screen_burden"],
+  "secondary_endpoints": ["accuracy", "precision", "F1", "AUROC", "average_precision", "score_stability", "prediction_transitions"]
+}

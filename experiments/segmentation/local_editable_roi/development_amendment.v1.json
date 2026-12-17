@@ -1,0 +1,15 @@
+{
+  "amendment": "visual_identity_development_only_v1",
+  "authorization": "Coordinator personally visually reviewed all eleven flagged pairs and determined different participants. The matching October visual review corroborates the recorded decisions.",
+  "authorized_utc": "2026-12-08T07:34:02.771006+00:00",
+  "core_use": "30 fixed fits conditional on six successful real-data smoke tests. Deployment fits may occur after reporting and ranking internal held-out results.",
+  "dataset_sha256": "0fc4d2d231df1b5bf6441d44f6f34dad149da88db12917c9bdeeb904cfdda8b8",
+  "limitation": "Unavailable acquisition-log evidence was not independently verified. Residual risk of participant overlap persists. No independent or clinical validation claim is authorized.",
+  "original_receipts_preserved": true,
+  "private_support": "data/processed/segmentation/local_editable_roi/identity_review_2026-12-06/development_amendment_support_v1.json",
+  "private_support_sha256": "92d8e03343ea89b6c831ab1238027af9b0734db7dcda78d6e376a952de65d7ba",
+  "protocol_sha256": "ecabdcb1048c0cce92ec43061c86fbac790a20dedb79402195edf9e1fd6e1ada",
+  "schema_version": 1,
+  "scope": "Replace the documentary identity clearance requirement only for this development comparison, final prototype fits and local operator-reviewed prototype. Preserve training recipes, thresholds, cohort, folds and frozen evaluation.",
+  "study_id": "SEG_LOCAL_EDITABLE_ROI"
+}

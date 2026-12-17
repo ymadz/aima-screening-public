@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#691d39" />
+    <title>AIMA</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="/" aria-label="AIMA home"
+          >AIMA<span class="brand-dot"></span></a
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <nav id="steps" aria-label="Screening progress" hidden></nav>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <section id="home" class="screen">
+        <div class="hero">
+          <div>
+            <h1>AIMA research prototype</h1>
+            <p class="lead">
+              Trace visible tissue in an eyelid or fingernail photograph to
+              explore how AIMA turns color into a research screening score.
+            </p>
+            <button class="primary" id="start">
+              Start screening <span aria-hidden="true">→</span>
+            </button>
+          </div>
+          <div class="specimen" id="specimen">
+            <span class="eyebrow">Acquisition sites</span>
+            <div class="guide-pair">
+              <figure>
+                <div class="sample-img eye" id="hero-eye"></div>
+                <figcaption>Palpebral conjunctiva</figcaption>
+              </figure>
+              <figure>
+                <div class="sample-img nail" id="hero-nail"></div>
+                <figcaption>Fingernail plate</figcaption>
+              </figure>
+            </div>
+            <small id="hero-note"
+              >Manual anatomical outlines guide feature extraction.</small
+            >
+          </div>
+        </div>
+      </section>
+      <section id="acquisition" class="screen" hidden>
+        <div class="heading">
+          <h1>Choose your photographs</h1>
+          <p>
+            Use the unmodified original. Add either site, or both from the same
+            participant.
+          </p>
+        </div>
+        <div class="acq-grid" id="inputs"></div>
+        <details id="capture-guide">
+          <summary>Capture and anatomical guides</summary>
+          <div id="guide-content"></div>
+        </details>
+        <label class="check" id="same-label" hidden
+          ><input type="checkbox" id="same" />Both photographs are from the same
+          participant.</label
+        >
+        <div class="actions">
+          <button class="primary" id="to-editor">
+            Review tissue outlines →</button
+          ><button id="demo" hidden>Load panel example</button>
+        </div>
+      </section>
+      <section id="segmentation" class="screen" hidden>
+        <div class="heading">
+          <h1>Review the tissue outline</h1>
+        </div>
+        <div class="edit-layout">
+          <div class="stage">
+            <div class="stage-head">
+              <b id="canvas-title"></b><span id="pixel-size"></span>
+            </div>
+            <canvas
+              id="canvas"
+              aria-label="Interactive anatomical polygon editor"
+            ></canvas>
+            <div class="toolbar" id="view-modes"></div>
+          </div>
+          <aside>
+            <div id="layers"></div>
+            <h2 id="region-name"></h2>
+            <p id="region-guide"></p>
+            <p class="muted">
+              Tap to add vertices, close the outline, then drag a point to
+              adjust it. Pinch or use the zoom controls for detail.
+            </p>
+            <div class="toolbar">
+              <button id="close-poly">Close outline</button
+              ><button id="undo">Undo</button><button id="reset">Reset</button>
+            </div>
+            <div class="toolbar">
+              <button id="minus" aria-label="Zoom out">−</button
+              ><button id="plus" aria-label="Zoom in">+</button
+              ><button id="fit-view">Fit</button
+              ><button id="detail">Full detail</button
+              ><button id="pan" aria-pressed="false">Pan</button>
+            </div>
+            <p id="suggestion-status" role="status" hidden></p>
+            <div class="toolbar" id="outline-actions" hidden>
+              <button id="auto-segment" type="button" hidden>Auto-Segment</button>
+              <button id="manual-trace" type="button" hidden>Draw manually instead</button>
+            </div>
+            <p id="poly-status" role="status"></p>
+            <button class="primary" id="confirm">Confirm outline</button>
+          </aside>
+        </div>
+        <div class="actions">
+          <button id="back-acq">← Acquisition</button
+          ><button class="primary" id="run" disabled>Run screening →</button>
+        </div>
+      </section>
+      <section id="results" class="screen" hidden>
+        <div class="heading">
+          <h1>Pathway comparison</h1>
+          <p id="result-context"></p>
+        </div>
+        <div id="cards" class="cards"></div>
+        <div id="interpretation" class="interpret"></div>
+        <h2>Image and chromatic analysis</h2>
+        <div id="analysis"></div>
+        <details id="evaluation">
+          <summary>Historical model evaluation</summary>
+          <div id="evaluation-body"></div>
+        </details>
+        <div class="actions">
+          <button id="edit-again">← Edit outlines</button
+          ><button id="new">Start a new screening</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        AIMA · Undergraduate thesis research ·  Zamboanga City, Western Mindanao State University<span
+          >Research screening only. A result does not establish a clinical
+          diagnosis.</span
+        >
+      </div>
+    </footer>
+  </body>
+</html>

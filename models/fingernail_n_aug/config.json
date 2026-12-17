@@ -1,0 +1,28 @@
+{
+  "id": "IMAGE_AUGMENTATION_20261028_V1",
+  "status": "exploratory_internal_cv",
+  "seeds": [20261028, 20261029, 20261030, 20261031, 20261032],
+  "strategies": {
+    "A0": {"flip_probability": 0, "rotation_degrees": 0, "translation_fraction": 0},
+    "A1": {"flip_probability": 0.5, "rotation_degrees": 0, "translation_fraction": 0},
+    "A2": {"flip_probability": 0, "rotation_degrees": 5, "translation_fraction": 0},
+    "A3": {"flip_probability": 0, "rotation_degrees": 10, "translation_fraction": 0},
+    "A4": {"flip_probability": 0, "rotation_degrees": 0, "translation_fraction": 0.03},
+    "A5": {"flip_probability": 0.5, "rotation_degrees": 5, "translation_fraction": 0},
+    "A6": {"flip_probability": 0.5, "rotation_degrees": 5, "translation_fraction": 0.03}
+  },
+  "sampling": {"S0": "natural", "S1": "non_anemia:anemia=3:1", "S2": "non_anemia:anemia=1:1"},
+  "sampling_implementation": "normalized per-patient loss weights; exact expected-risk sampler equivalent, no class_weight, total weight=number of training patients",
+  "views": "one original and one independently seeded geometric view per training patient, equal within-patient weight; A0 uses one original",
+  "canvas": {"size": 224, "max_tissue_extent": 176, "background": "ImageNet mean", "mask_interpolation": "nearest", "image_interpolation": "bilinear premultiplied tissue with alpha division"},
+  "learned_preprocessing": "original training patients only; embedding StandardScaler/PCA8, then feature StandardScaler; no augmented or held-out rows fit normalization",
+  "eyelid": "119 subjects (19/100), E5 CP classification backbone frozen, exact original robust18 vector concatenated with image embedding; logistic C=.1",
+  "nail": "113 subjects (18/95), reviewed corrected central polygon, frozen ImageNet MobileNetV3-Small, PCA8 logistic C=.1 experimental direct-classification baseline",
+  "thresholds": {"eyelid_inner_specificity": 0.8, "nail_inner_specificity": 0.85, "secondary_inner_specificity": 0.7, "secondary_max_referral": 0.4},
+  "inner_folds": "eyelid exact E5 three StratifiedKFold seed20261011; nail historical three StratifiedGroupKFold seed20261014",
+  "outer_folds": "unchanged historical subject assignments, separate site cohorts",
+  "selection": "full prespecified grid; no winner confirmation on reused patients; all best-arm descriptions exploratory",
+  "photometric_augmentation": "none",
+  "bootstrap": {"replicates": 2000, "unit": "subject, class-stratified; same subject draw across all seeds and paired arms", "limit": "conditional on fitted models and reused folds; excludes refit/selection uncertainty"},
+  "fusion_gate": "only if both sites show credible individual gains with compatible paired refits; never fuse incompatible OOF scopes"
+}

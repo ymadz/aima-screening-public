@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+aima_env/
+
+# Private research data and fitted models are never part of this repository
+data/
+generated/
+prototype/artifacts/
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.pt
+*.pth
+
+# Participant images, masks and documents
+*.dng
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.roi
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+*.zip
+
+# Local notes
+*.local.md
+.DS_Store
