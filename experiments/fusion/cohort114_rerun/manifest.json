@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "COHORT114_REFIT",
+  "category": "fusion",
+  "title": "Representative nail and matched fusion refit on the completed central review",
+  "status": "COMPLETED_VERIFIED",
+  "evidence_role": "exploratory internal development; decided after the 113 results were known",
+  "objective": "Re-evaluate the representative nail and fusion configurations after completing the last central nail review.",
+  "method": "Unchanged folds, settings and cutoff rules imported from N_AUG, FUSION_OPTIMIZATION and REPRESENTATIVE_ROBUSTNESS. The 113 results were rebuilt with zero difference before the 114 results.",
+  "cohort": {
+    "source": "local",
+    "evaluation": "internal_cross_validation",
+    "group": "subject_id",
+    "eyelid": {
+      "subjects": 119,
+      "anemia": 19,
+      "non_anemia": 100
+    },
+    "nail": {
+      "subjects": 114,
+      "anemia": 19,
+      "non_anemia": 95
+    },
+    "fusion_and_controls": {
+      "subjects": 114,
+      "anemia": 19,
+      "non_anemia": 95
+    }
+  },
+  "finding": "Primary-seed fusion 17/19 and 77/95; standalone nail 11/19 and 82/95. Three-seed mean fusion sensitivity 80.70% against 81.48% at 113.",
+  "limitations": "Cohort change decided after the 113 results were known. Reused development data, exploratory selection, no independent test.",
+  "artifact_root": "data/processed/cohort114_rerun_2026-12-16",
+  "source_files": [
+    "experiments/fusion/cohort114_rerun/fit.py",
+    "experiments/fusion/cohort114_rerun/manuscript_examples.py",
+    "experiments/fusion/cohort114_rerun/manuscript_figures.py",
+    "experiments/fusion/cohort114_rerun/manuscript_gallery.py",
+    "experiments/fusion/cohort114_rerun/manuscript_psnr.py",
+    "experiments/fusion/cohort114_rerun/manuscript_values.py",
+    "experiments/fusion/cohort114_rerun/robustness.py",
+    "experiments/fusion/cohort114_rerun/run.py",
+    "experiments/fusion/cohort114_rerun/search.py"
+  ],
+  "source_reference_hashes": {
+    "experiments/fusion/cohort114_rerun/fit.py": "f26aac40f1f17db22ef721eafdf6d54e564de759492233264a17feab5be7f368",
+    "experiments/fusion/cohort114_rerun/manuscript_examples.py": "d8e0dcca118e86ca587deac5f0f6d18677797c087deb362c236cbc06bff05a63",
+    "experiments/fusion/cohort114_rerun/manuscript_figures.py": "39a680f8de25e9253aeee60638ff9cacbc0a33300ad45c27ce5667ea3ebe5731",
+    "experiments/fusion/cohort114_rerun/manuscript_gallery.py": "f4959c641f15925248e3e49da7c50246b3bc37eeee338a5c49c2c42a739a6e37",
+    "experiments/fusion/cohort114_rerun/manuscript_psnr.py": "658bc15f8e177b2a0fe9b8d2fff9a405db0994bf6ca4f63200f74cff199b552e",
+    "experiments/fusion/cohort114_rerun/manuscript_values.py": "e72c86726c08e1edfd5f9beb8b94b75bd1a098db1b7a86d159f5788cade7a6ea",
+    "experiments/fusion/cohort114_rerun/robustness.py": "9c14229936a8fd59fdb7d813e8f1316a4c86acd4eed85740485d4fdbbb5d501a",
+    "experiments/fusion/cohort114_rerun/run.py": "4864140207320412fc08000352e8997b219771e8f2fd5b436e857ecde36bee0e",
+    "experiments/fusion/cohort114_rerun/search.py": "5434dd09d9a3a2324b02d5e45a057264cdbf262e12d5975bbe72246f886ebe41"
+  },
+  "source_worktree": "/Users/madz/Documents/aima-screening",
+  "source_lineage_note": "Refit sources are SHA-256 pinned as of 17 December 2026. Original study modules are imported unchanged.",
+  "hash_manifests": [],
+  "artifacts": {
+    "configuration": [
+      "data/processed/cohort114_rerun_2026-12-16/input_fingerprints.json",
+      "data/processed/cohort114_rerun_2026-12-16/fusion_search/cohort114/configuration.json"
+    ],
+    "reports": [
+      "experiments/fusion/cohort114_rerun/README.md"
+    ],
+    "metrics": [
+      "data/processed/cohort114_rerun_2026-12-16/summary.json",
+      "data/processed/cohort114_rerun_2026-12-16/robustness/cohort114/seed_metrics.csv",
+      "data/processed/cohort114_rerun_2026-12-16/robustness/cohort114/condition_summary.csv",
+      "data/processed/cohort114_rerun_2026-12-16/robustness/cohort114/paired_bootstrap.csv",
+      "data/processed/cohort114_rerun_2026-12-16/fusion_search/cohort114/metrics.json"
+    ],
+    "predictions": [
+      "data/processed/cohort114_rerun_2026-12-16/fusion_search/cohort114/oof_predictions_private.npz"
+    ],
+    "folds_scopes": [],
+    "checkpoints": [
+      "data/processed/cohort114_rerun_2026-12-16/cohort114"
+    ],
+    "verification": [],
+    "historical_sources": [],
+    "figures": []
+  },
+  "reproduction": "Run run.py, robustness.py, search.py and fit.py from the repository root into a new output location. Each rebuilds the 113 results before computing 114.",
+  "reproducibility": {
+    "classification": "Verifiable only",
+    "verification": "113 results rebuilt with zero difference",
+    "replay": "not run separately",
+    "retraining": "included in run.py",
+    "fresh_numerical_reproduction": "113 rebuilt exactly"
+  },
+  "operations": {
+    "verify": {
+      "scope": "Declared evidence and source hashes."
+    },
+    "replay": {
+      "reason": "The scripts refit and refuse to overwrite an existing run."
+    },
+    "retrain": {
+      "reason": "Rerun requires a new output directory and owner approval."
+    }
+  }
+}

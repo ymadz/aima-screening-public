@@ -9,7 +9,7 @@ This folder shows the three representative models from the thesis and the automa
 | [Fusion: raw geometric mean](fusion_geometric/) | √(eyelid score × nail score) from two separately fitted branches, cutoff chosen inside each training fold | 114 matched (19 anemic) | 77 / 18 / 2 / 17 | 89.5% · 81.1% |
 | [Automatic segmentation](segmentation/) | MobileNetV3-Small U-Net proposes editable outlines for both sites; the operator corrects and confirms them | 140 eyelid, 135 nail images | Delivered Dice 0.809 conjunctiva · 0.933 nail | — |
 
-The confusion matrices are participant-held-out results from five-fold internal cross-validation. The fusion row is seed 20261029. They are internal development evidence: there is no independent external test yet, and clinical use is not established.
+The confusion matrices are participant-held-out results from five-fold internal cross-validation. The fusion row is seed 20261029. They are internal development evidence. A later test of the frozen prototype on 13 newly recruited participants (6 anemic) detected 1/6 with the eyelid, 2/6 with the fingernail and 1/6 with fusion, with no false positives ([summary](../README.md#limitations)). External validation and clinical use are not established.
 
 ## How to read this folder
 

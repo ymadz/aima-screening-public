@@ -1,0 +1,39 @@
+{
+  "id": "ALTERNATIVE_FUSION_114",
+  "written": "2026-12-18, before any run of the two new methods on any cohort",
+  "requested_by": "Adviser at the revision check (fusion item 7): compare the geometric mean with fusion methods the team has never tried. Owner approved this plan as the added comparison on 18 December 2026.",
+  "cohort": "The 114-person matched eyelid/nail cohort (19 anemia, 95 non-anemia) of COHORT114_REFIT, with its saved five subject folds and labels. No new participants. The 13 independent-test participants are not used.",
+  "seeds": [20261029, 20261030, 20261031],
+  "inner_folds": "Three stratified inner folds per outer training fold, from modeling.Engine.split (seeded).",
+  "threshold_policy": "joint50 (0.5 accuracy + 0.5 sensitivity; training specificity >= 70%, referrals <= 40%) from inner out-of-fold scores, as in modeling.thresholds.",
+  "existing_methods_rerun": {
+    "reference": "prob__e4__nail__geometric__raw__0.5",
+    "comparators": ["feature__hybrid_nail__lr2__balanced", "feature__embeddings__lr2__balanced", "stack__e4__nail__lr2__two__balanced"],
+    "single_site_references": ["base__e4", "base__nail"],
+    "reproduction_gate": "Fresh scores equal the saved cohort114 fusion-search predictions within 1e-9 and joint50 decisions are identical, otherwise stop."
+  },
+  "new_methods": {
+    "likelihood_ratio": {
+      "source": "Nandakumar, Chen, Dass and Jain, Likelihood ratio-based biometric score fusion, IEEE TPAMI 2008 (to be read by the team before citing).",
+      "branches": "E4 eyelid and nail base models (modeling.Engine.fit_base 'e4' and 'nail'), the same branches as the geometric mean.",
+      "density_training_scores": "Inner out-of-fold branch scores of the training partition (modeling.Engine.base_oof).",
+      "transform": "logit of scores clipped to [1e-6, 1 - 1e-6].",
+      "density": "One 1-D Gaussian kernel density per site and class (scipy.stats.gaussian_kde, Scott bandwidth); density floor 1e-12.",
+      "fused_score": "log LR(eyelid) + log LR(nail); sites assumed conditionally independent given the class.",
+      "held_out_scoring": "Branch models refit on the whole training partition."
+    },
+    "two_kernel_svm": {
+      "source": "Multiple kernel learning, after Gonen and Alpaydin, Multiple kernel learning algorithms, JMLR 2011 (to be read by the team before citing). Fixed weight grid, not an MKL optimizer.",
+      "eyelid_input": "Robust18 (first 18 eyelid columns), StandardScaler fitted on the training partition.",
+      "nail_input": "Nail embedding, StandardScaler + PCA(8) fitted on the training partition (modeling.Engine.projection 'nail').",
+      "kernels": "RBF per site, gamma = 1 / number of features of that site (1/18 and 1/8).",
+      "combined_kernel": "beta * K_eyelid + (1 - beta) * K_nail",
+      "classifier": "sklearn SVC(kernel='precomputed', C=1, class_weight='balanced'); score = decision_function.",
+      "beta_grid": [0.25, 0.5, 0.75],
+      "beta_selection": "Mean inner 3-fold AUROC within the training partition; ties go to 0.5, then the smaller beta. Beta is then held fixed for the threshold's inner out-of-fold scores and the final refit.",
+      "known_limit": "The threshold's inner scores reuse the beta choice made on the same training partition, so threshold selection is mildly optimistic within training. Held-out participants never influence beta or the threshold."
+    }
+  },
+  "uncertainty": "2,000 class-stratified paired participant resamples, reference = geometric mean (dual_site_optimization/analyze.py bootstrap). Conditional on saved fits; no multiplicity correction.",
+  "stopping_rule": "The fusion rule stays the raw geometric mean whatever this comparison shows (revision tracker item 7). No method, setting or threshold is changed after the 114 results are seen. Results are reported as internal cross-validation on a cohort reused for earlier selection."
+}

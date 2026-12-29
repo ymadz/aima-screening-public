@@ -2,7 +2,7 @@
 
 AIMA studies whether smartphone photographs of the inner lower eyelid (palpebral conjunctiva) and the fingernail can support preliminary anemia screening, with laboratory hemoglobin as the reference. This repository is the **code release**: how the three representative models, the automatic segmentation and the local prototype were built.
 
-These are internal development results. Independent external validation and clinical use are not established.
+These are internal development results, followed by one small [independent test](#limitations). External validation and clinical use are not established.
 
 ## Representative models
 
@@ -23,8 +23,10 @@ Participant-held-out results from five-fold internal cross-validation. The fusio
 | [`experiments/segmentation/local_editable_roi/`](experiments/segmentation/local_editable_roi/README.md) | U-Net segmentation: architectures, fold training, evaluation, the locked protocol and the review interface |
 | [`prototype/`](prototype/README.md) | Local browser application: capture, outline editing with automatic proposals, scoring and explanation |
 | [`src/`](src/) | Shared research modules imported by the code above (colour features, validation, nail region handling) |
-| `experiments/fusion/dual_site_optimization/` | The fusion modules at the import path the prototype and segmentation code use |
-| `experiments/exploratory/` | Four small modules and a design file that the prototype and demo import for model loading and image perturbation |
+| [`experiments/fusion/cohort114_rerun/`](experiments/fusion/cohort114_rerun/README.md) | The 114-person refit behind the fingernail and fusion results above: the standalone nail model, matched models and geometric fusion over three seeds, the 299-method fusion search and the scripts that built the manuscript's tables and figures |
+| [`experiments/fusion/alternative_fusion_114/`](experiments/fusion/alternative_fusion_114/README.md) | The comparison of the geometric mean with likelihood-ratio fusion, a two-kernel SVM, feature fusion and stacking, with settings fixed before the run |
+| `experiments/fusion/dual_site_optimization/` | The fusion modules (search, analysis, input audit and their tests) at the import path the code above uses |
+| `experiments/exploratory/` | Small modules for model loading and image perturbation, the robustness replay runner and its design file |
 | [`scripts/demo_representative_pair.py`](scripts/demo_representative_pair.py) | Scores one eyelid and nail pair with the three models |
 
 ## How it works
@@ -45,14 +47,17 @@ OMP_NUM_THREADS=1 python -m unittest \
   experiments.segmentation.local_editable_roi.test_phase1 \
   experiments.segmentation.local_editable_roi.test_review \
   experiments.segmentation.local_editable_roi.test_smoke_backends \
+  experiments.fusion.dual_site_optimization.test_modeling \
+  experiments.fusion.dual_site_optimization.test_audit \
+  experiments.fusion.alternative_fusion_114.test_fusion_methods \
   prototype.test_segmentation
 ```
 
-These 17 tests run without private data. Keep `prototype.test_segmentation` last: loading it first has crashed the Python process on macOS in the same run. The prototype screening tests and browser rehearsal need the private model bundle and are kept in the private research repository.
+These 34 tests run without private data. Keep `prototype.test_segmentation` last: loading it first has crashed the Python process on macOS in the same run. The prototype screening tests and browser rehearsal need the private model bundle and are kept in the private research repository.
 
 ## Provenance
 
-Every copied file is byte-identical to private research commit `93c6a00`. [`models/MIRRORS.json`](models/MIRRORS.json) lists each file, where it came from and its SHA-256. The private repository keeps the full history, study manifests, hash ledgers and verification receipts. A few source files keep the absolute paths of the machine they ran on; they were left unchanged so the bytes match.
+Every copied file is byte-identical to private research commit `9e6126e`. [`models/MIRRORS.json`](models/MIRRORS.json) lists each file, where it came from and its SHA-256. The private repository keeps the full history, study manifests, hash ledgers and verification receipts. A few source files keep the absolute paths of the machine they ran on; they were left unchanged so the bytes match.
 
 ## Data availability
 
@@ -61,7 +66,7 @@ Participant photographs, outlines and masks, clinical records, fitted models, fo
 ## Limitations
 
 - Small internal cohort (19 anemic participants), evaluated by internal cross-validation. Some choices, including the fusion rule and the 114-person cohort, were made after earlier results were known.
-- No independent test set yet. A prospective test on newly recruited participants is planned with the frozen prototype models.
+- The independent test is small: 13 newly recruited participants (6 anemic) scored once with the frozen prototype. Sensitivity was low (eyelid 1/6, fingernail 2/6, fusion 1/6) and specificity high (7/7, 6/6, 6/6), with wide intervals. The fusion-method comparison reuses the cohort that selected the geometric mean.
 - Automatic outlines require correction; unedited proposals changed downstream decisions.
 - Not a medical device. Clinical safety, calibration, fairness and deployment need separate evidence.
 

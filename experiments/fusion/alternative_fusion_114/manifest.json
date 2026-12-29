@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "ALTERNATIVE_FUSION_114",
+  "category": "fusion",
+  "title": "Geometric-mean fusion versus two new and three existing fusion methods on 114",
+  "status": "COMPLETED_VERIFIED",
+  "evidence_role": "exploratory internal development; requested by the adviser after the geometric mean was chosen",
+  "objective": "Compare the raw geometric mean with fusion methods not tried before (likelihood-ratio fusion, two-kernel SVM) and re-run feature fusion and stacking, for the Chapter 4 fusion table.",
+  "method": "Settings fixed in design.json before the run. Same folds, seeds, E4/nail branches and joint50 cutoff rule as COHORT114_REFIT. Existing methods refit and checked against the saved 114 fusion-search predictions (zero difference) before reporting.",
+  "cohort": {
+    "source": "local",
+    "evaluation": "internal_cross_validation",
+    "group": "subject_id",
+    "fusion_and_controls": {
+      "subjects": 114,
+      "anemia": 19,
+      "non_anemia": 95
+    }
+  },
+  "finding": "Three-seed mean accuracy/sensitivity: geometric mean 81.6%/80.7%; likelihood-ratio fusion 72.5%/56.1%; two-kernel SVM 74.0%/57.9%; feature fusion 75.1%/68.4% (all inputs) and 77.8%/78.9% (embeddings); stacking 73.1%/61.4%. Paired sensitivity intervals exclude zero against both new methods and stacking, not against feature fusion.",
+  "limitations": "Cohort reused from the 299-method search that chose the geometric mean, so the comparison favours it. Conditional bootstrap intervals, no multiplicity correction, 19 anemic participants, no independent test.",
+  "artifact_root": "data/processed/alternative_fusion_114_2026-12-18",
+  "source_files": [
+    "experiments/fusion/alternative_fusion_114/design.json",
+    "experiments/fusion/alternative_fusion_114/fusion_methods.py",
+    "experiments/fusion/alternative_fusion_114/run.py",
+    "experiments/fusion/alternative_fusion_114/table.py",
+    "experiments/fusion/alternative_fusion_114/test_fusion_methods.py"
+  ],
+  "source_reference_hashes": {
+    "experiments/fusion/alternative_fusion_114/design.json": "0ee0cdff3aac518647521ad8f5cf9535aba28a64e7aa7dd0c2bbf067ade51a77",
+    "experiments/fusion/alternative_fusion_114/fusion_methods.py": "bf30fca35e84d139bc9273ce130e714727849546bc24d076b4b7435ef4beaae4",
+    "experiments/fusion/alternative_fusion_114/run.py": "53858034113f05b8e7e4dbd22f25b6d886c46ebc1a1fd80e954942bf90938d9e",
+    "experiments/fusion/alternative_fusion_114/table.py": "f92dea7963b701e74a6d3d91136fc89ac4d97de2a171f37c455eb8366fa3df68",
+    "experiments/fusion/alternative_fusion_114/test_fusion_methods.py": "42a0c7802d3bb9de0d2870194916a7b3f5691427d2061ecb4053833f2fdd282c"
+  },
+  "source_worktree": "/Users/madz/Documents/aima-screening",
+  "source_lineage_note": "Sources SHA-256 pinned on 18 December 2026 after the run; design.json hash recorded in summary.json before results. Imports dual_site_optimization and cohort114_rerun modules unchanged.",
+  "hash_manifests": [],
+  "artifacts": {
+    "configuration": [
+      "data/processed/alternative_fusion_114_2026-12-18/input_fingerprints.json"
+    ],
+    "reports": [
+      "experiments/fusion/alternative_fusion_114/README.md"
+    ],
+    "metrics": [
+      "data/processed/alternative_fusion_114_2026-12-18/summary.json"
+    ],
+    "predictions": [
+      "data/processed/alternative_fusion_114_2026-12-18/predictions_private.npz"
+    ],
+    "folds_scopes": [],
+    "checkpoints": [
+      "data/processed/alternative_fusion_114_2026-12-18/models"
+    ],
+    "verification": [],
+    "historical_sources": [],
+    "figures": []
+  },
+  "reproduction": "Run run.py then table.py from the repository root into a new output location; run.py checks the existing methods against the saved 114 predictions first.",
+  "reproducibility": {
+    "classification": "Verifiable only",
+    "verification": "Existing methods reproduced saved 114 predictions with zero difference",
+    "replay": "not run separately",
+    "retraining": "included in run.py",
+    "fresh_numerical_reproduction": "existing methods exact; new methods single run"
+  },
+  "operations": {
+    "verify": {
+      "scope": "Declared evidence and source hashes."
+    },
+    "replay": {
+      "reason": "The script refits and refuses to overwrite an existing run."
+    },
+    "retrain": {
+      "reason": "Rerun requires a new output directory and owner approval."
+    }
+  }
+}

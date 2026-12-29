@@ -1,7 +1,7 @@
 {
   "description": "Every file in this repository that was copied from the private AIMA research repository. Each copy is byte-identical to its source at the commit below.",
   "source_repository": "private AIMA research repository",
-  "source_commit": "93c6a00bce20c038a973503030ca1f54fa822075",
+  "source_commit": "9e6126e13bc32c7f89f3d90373b944a6d011c407",
   "files": [
     {
       "path": "experiments/exploratory/noise_robustness/noise.py",
@@ -24,9 +24,114 @@
       "sha256": "509716745af862bf39e3a09b101527d74b52174295d4e2dd8bf2a2d66ae81382"
     },
     {
+      "path": "experiments/exploratory/representative_robustness/run.py",
+      "source_path": "experiments/exploratory/representative_robustness/run.py",
+      "sha256": "96e694cd1a1a2012b2cdbd99578e34e788c732c3df24e7a21600951d0c88ed75"
+    },
+    {
       "path": "experiments/exploratory/representative_robustness/shared.py",
       "source_path": "experiments/exploratory/representative_robustness/shared.py",
       "sha256": "5660e4197953d7296e39f577a9af137654701452d311bec8edd0f9ae9d047338"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/README.md",
+      "source_path": "experiments/fusion/alternative_fusion_114/README.md",
+      "sha256": "6cdc327d14aefb98c1070dda06e2110aadf166381f9a9723a597c8de939800ed"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/design.json",
+      "source_path": "experiments/fusion/alternative_fusion_114/design.json",
+      "sha256": "0ee0cdff3aac518647521ad8f5cf9535aba28a64e7aa7dd0c2bbf067ade51a77"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/fusion_methods.py",
+      "source_path": "experiments/fusion/alternative_fusion_114/fusion_methods.py",
+      "sha256": "bf30fca35e84d139bc9273ce130e714727849546bc24d076b4b7435ef4beaae4"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/manifest.json",
+      "source_path": "experiments/fusion/alternative_fusion_114/manifest.json",
+      "sha256": "054c90319886a9a8e8abde48e0390a9fdf179d8037e6f5636672fa1d6a6e5470"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/run.py",
+      "source_path": "experiments/fusion/alternative_fusion_114/run.py",
+      "sha256": "53858034113f05b8e7e4dbd22f25b6d886c46ebc1a1fd80e954942bf90938d9e"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/table.py",
+      "source_path": "experiments/fusion/alternative_fusion_114/table.py",
+      "sha256": "f92dea7963b701e74a6d3d91136fc89ac4d97de2a171f37c455eb8366fa3df68"
+    },
+    {
+      "path": "experiments/fusion/alternative_fusion_114/test_fusion_methods.py",
+      "source_path": "experiments/fusion/alternative_fusion_114/test_fusion_methods.py",
+      "sha256": "42a0c7802d3bb9de0d2870194916a7b3f5691427d2061ecb4053833f2fdd282c"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/README.md",
+      "source_path": "experiments/fusion/cohort114_rerun/README.md",
+      "sha256": "6c721c382d9116296ab0c88554fd9dbc7daa652865514286e613b7577083662c"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/fit.py",
+      "source_path": "experiments/fusion/cohort114_rerun/fit.py",
+      "sha256": "f26aac40f1f17db22ef721eafdf6d54e564de759492233264a17feab5be7f368"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manifest.json",
+      "source_path": "experiments/fusion/cohort114_rerun/manifest.json",
+      "sha256": "170998416d90200479f9e8976a0ff6daa37f0ead8dd3832f2f95f16a047cd0f8"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manuscript_examples.py",
+      "source_path": "experiments/fusion/cohort114_rerun/manuscript_examples.py",
+      "sha256": "d8e0dcca118e86ca587deac5f0f6d18677797c087deb362c236cbc06bff05a63"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manuscript_figures.py",
+      "source_path": "experiments/fusion/cohort114_rerun/manuscript_figures.py",
+      "sha256": "39a680f8de25e9253aeee60638ff9cacbc0a33300ad45c27ce5667ea3ebe5731"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manuscript_gallery.py",
+      "source_path": "experiments/fusion/cohort114_rerun/manuscript_gallery.py",
+      "sha256": "f4959c641f15925248e3e49da7c50246b3bc37eeee338a5c49c2c42a739a6e37"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manuscript_psnr.py",
+      "source_path": "experiments/fusion/cohort114_rerun/manuscript_psnr.py",
+      "sha256": "658bc15f8e177b2a0fe9b8d2fff9a405db0994bf6ca4f63200f74cff199b552e"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/manuscript_values.py",
+      "source_path": "experiments/fusion/cohort114_rerun/manuscript_values.py",
+      "sha256": "e72c86726c08e1edfd5f9beb8b94b75bd1a098db1b7a86d159f5788cade7a6ea"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/robustness.py",
+      "source_path": "experiments/fusion/cohort114_rerun/robustness.py",
+      "sha256": "9c14229936a8fd59fdb7d813e8f1316a4c86acd4eed85740485d4fdbbb5d501a"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/run.py",
+      "source_path": "experiments/fusion/cohort114_rerun/run.py",
+      "sha256": "4864140207320412fc08000352e8997b219771e8f2fd5b436e857ecde36bee0e"
+    },
+    {
+      "path": "experiments/fusion/cohort114_rerun/search.py",
+      "source_path": "experiments/fusion/cohort114_rerun/search.py",
+      "sha256": "5434dd09d9a3a2324b02d5e45a057264cdbf262e12d5975bbe72246f886ebe41"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/analyze.py",
+      "source_path": "experiments/fusion/dual_site_optimization/analyze.py",
+      "sha256": "f5617840020b8be66828b35b19b372ca3cf250d494e3b5e3d59a84fef1b3c5b1"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/audit.py",
+      "source_path": "experiments/fusion/dual_site_optimization/audit.py",
+      "sha256": "07c808a741e72a35676b655b25f186a0f957c942b8f60508a1504a4ca9f2e152"
     },
     {
       "path": "experiments/fusion/dual_site_optimization/inputs.py",
@@ -42,6 +147,16 @@
       "path": "experiments/fusion/dual_site_optimization/run.py",
       "source_path": "experiments/fusion/dual_site_optimization/run.py",
       "sha256": "803bb81cef024e53f748100b58e33fa2b0e29a24d73719e9c85452d95c8032f6"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/test_audit.py",
+      "source_path": "experiments/fusion/dual_site_optimization/test_audit.py",
+      "sha256": "96513b97311476132cb1f850d4b8ff4ebf16aaddafc3a9e4efbc3236e602f60d"
+    },
+    {
+      "path": "experiments/fusion/dual_site_optimization/test_modeling.py",
+      "source_path": "experiments/fusion/dual_site_optimization/test_modeling.py",
+      "sha256": "4d7929e4a378342f68cc46860e6d3dcbba64b35b56c6bc30075b8de7081285e0"
     },
     {
       "path": "experiments/segmentation/local_editable_roi/deployment.py",
@@ -432,6 +547,11 @@
       "path": "src/local_nail_central_roi_experiment.py",
       "source_path": "src/local_nail_central_roi_experiment.py",
       "sha256": "12e574ba0000c657fee810df7a2b571503662654938b652e0303e93742423c7a"
+    },
+    {
+      "path": "src/local_nail_corrected_glare_classifier.py",
+      "source_path": "src/local_nail_corrected_glare_classifier.py",
+      "sha256": "e930862a61f307fb2de09298ac4a7e6fa74f41bb09a46ecc3cf0cab23822e648"
     },
     {
       "path": "src/local_nail_hb_e1.py",
